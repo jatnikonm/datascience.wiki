@@ -1,4 +1,4 @@
-tujuan: menampilkan isi dari sebuah list dengan menggunakan **loop for **
+tujuan: menampilkan isi dari sebuah list dengan menggunakan **loop for**
 
 contoh:
 ```
